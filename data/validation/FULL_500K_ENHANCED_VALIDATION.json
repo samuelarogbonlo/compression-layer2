@@ -1,0 +1,23 @@
+{
+  "validation_metadata": {
+    "timestamp": "2025-06-08T14:21:45.842599",
+    "dataset_size": 500000,
+    "transactions_processed": 500000,
+    "dictionary_size": 65000,
+    "processing_time_minutes": 0.8261297821998597,
+    "validation_type": "full_500k_enhanced"
+  },
+  "compression_results": {
+    "average_compression_percent": 62.54944511939334,
+    "total_original_bytes": 338619872,
+    "total_compressed_bytes": 126815021,
+    "space_savings_bytes": 211804851,
+    "transactions_per_second": 10087.19636174224
+  },
+  "marketing_validation": {
+    "target_achieved": false,
+    "marketing_compression": 62.5,
+    "peak_compression": 81.1,
+    "defi_compression": 58.5
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "validation_metadata": {
+    "total_transactions": 500000,
+    "validation_type": "complete_dataset_test",
+    "algorithms_tested": 5,
+    "total_operations": 2500000,
+    "test_timestamp": "2025-06-08T08:11:18.020137",
+    "networks": [
+      "arbitrum_mainnet",
+      "optimism_mainnet",
+      "base_mainnet"
+    ],
+    "total_test_duration_minutes": 9.798611398537954
+  },
+  "algorithm_results": [
+    {
+      "algorithm": "Zero Byte RLE",
+      "savings_percent": 48.0887158329562,
+      "original_bytes": 338619872,
+      "compressed_bytes": 175781924,
+      "successful_compressions": 500000,
+      "failed_compressions": 0,
+      "processing_time_minutes": 0.5126752495765686,
+      "transactions_per_second": 16254.60433328124
+    },
+    {
+      "algorithm": "Address Dictionary",
+      "savings_percent": 28.58708008725489,
+      "original_bytes": 338619872,
+      "compressed_bytes": 241818338,
+      "successful_compressions": 500000,
+      "failed_compressions": 0,
+      "processing_time_minutes": 2.115324016412099,
+      "transactions_per_second": 3939.506793605971
+    },
+    {
+      "algorithm": "Function Selector",
+      "savings_percent": 0.045936465299945536,
+      "original_bytes": 338619872,
+      "compressed_bytes": 338464322,
+      "successful_compressions": 500000,
+      "failed_compressions": 0,
+      "processing_time_minutes": 0.013588515917460124,
+      "transactions_per_second": 613262.9482095015
+    },
+    {
+      "algorithm": "Calldata Pattern",
+      "savings_percent": 37.90037874682086,
+      "original_bytes": 338619872,
+      "compressed_bytes": 210281658,
+      "successful_compressions": 500000,
+      "failed_compressions": 0,
+      "processing_time_minutes": 3.1331560174624125,
+      "transactions_per_second": 2659.7249823781895
+    },
+    {
+      "algorithm": "Sequence CZIP",
+      "savings_percent": 45.62546051638694,
+      "original_bytes": 338619872,
+      "compressed_bytes": 184122996,
+      "successful_compressions": 500000,
+      "failed_compressions": 0,
+      "processing_time_minutes": 4.023866069316864,
+      "transactions_per_second": 2070.9768142825124
+    }
+  ],
+  "validation_status": {
+    "all_algorithms_tested_on_full_500k": true,
+    "compression_decompression_verified": true,
+    "production_validation_complete": true,
+    "real_data_breakthrough_achieved": true
+  }
+}
