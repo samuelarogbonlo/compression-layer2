@@ -96,18 +96,6 @@ zerocompress/
 
 ---
 
-## 🔮 Evolution to Fusion Core
-
-**The Journey**:
-1. **Built ZeroCompress** → Proven we can ship L2 infrastructure
-2. **Deployed with L2s** → Discovered fragmentation pain points  
-3. **Identified bigger opportunity** → Why just compress when you can unify?
-4. **Developing Fusion Core** → Complete L2 infrastructure stack
-
-**The Synergy**:
-- ZeroCompress makes remaining transactions 73% cheaper
-- Fusion Core eliminates redundant cross-chain transactions entirely
-- Together: **Complete cost + UX optimization**
 
 ---
 
@@ -118,9 +106,5 @@ zerocompress/
 - **Performance Data**: [reports/](./reports/) for validation results
 - **Business Case**: [docs/business/](./docs/business/) for ROI analysis
 
-**Ready to deploy ZeroCompress or learn about Fusion Core?**  
-**Contact**: team@fusion-labs.io
+**Ready to deploy ZeroCompress or learn, reach out
 
----
-
-*ZeroCompress: The foundation that led to our bigger vision* 
